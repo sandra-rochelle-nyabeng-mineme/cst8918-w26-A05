@@ -24,3 +24,25 @@ provider "azurerm" {
 provider "cloudinit" {
   # Configuration options
 }
+
+#################################
+# Variables
+#################################
+
+variable "labelPrefix" {
+  description = "Prefix for all resource names"
+  type        = string
+  default     = "nyab0008"
+}
+
+variable "region" {
+  description = "Azure region"
+  type        = string
+  default     = "Canada Central"
+}
+
+variable "admin_nyab0008" {
+  description = "Admin username for the VM"
+  type        = string
+  default     = "azureuser"
+}
